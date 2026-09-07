@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automate Demand — B2B demand generation that runs itself, inside your guardrails</title>
+<meta name="description" content="Automate Demand runs your paid search, paid social and pipeline programs continuously inside guardrails you define. Bounded autonomy for B2B demand generation — a sister brand of campaignautomation.ai.">
+<link rel="canonical" href="https://automatedemand.ai/">
+<meta property="og:title" content="Automate Demand — demand generation that runs itself, inside your guardrails">
+<meta property="og:description" content="Bounded autonomy for B2B demand generation. Paid search, paid social and pipeline programs that optimize continuously without per-step approvals or runaway spend.">
+<meta property="og:url" content="https://automatedemand.ai/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230B0B0C'/%3E%3Cpath d='M14 50 L32 14 L50 50 H41 L32 30 L23 50 Z' fill='%23C6FF3D'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B0B0C; --ink-2:#141416; --ink-3:#1E1E22; --line:#2A2A30;
+  --bone:#F3EFE6; --bone-2:#E6E0D3; --mute:#9A978F;
+  --lime:#C6FF3D; --lime-ink:#0B0B0C;
+  --h:'Syne',system-ui,sans-serif; --b:'Inter',system-ui,sans-serif; --m:'JetBrains Mono',ui-monospace,monospace;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--bone);font-family:var(--b);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.mono{font-family:var(--m);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--lime)}
+h1,h2,h3{font-family:var(--h);line-height:1.05;letter-spacing:-.01em}
+h1{font-size:clamp(44px,7vw,92px);font-weight:800}
+h2{font-size:clamp(32px,4.5vw,56px);font-weight:700}
+h3{font-size:22px;font-weight:700}
+p.lede{font-size:clamp(18px,2vw,22px);color:var(--bone-2);max-width:62ch}
+.btn{display:inline-block;padding:16px 26px;font-family:var(--h);font-weight:700;font-size:15px;letter-spacing:.02em;border:1px solid var(--lime);transition:background .15s,color .15s}
+.btn.solid{background:var(--lime);color:var(--lime-ink)}
+.btn.solid:hover{background:var(--bone);border-color:var(--bone)}
+.btn.ghost{color:var(--lime)}
+.btn.ghost:hover{background:var(--lime);color:var(--lime-ink)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(11,11,12,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--h);font-weight:800;font-size:18px;letter-spacing:-.01em}
+.brand i{display:inline-block;width:26px;height:26px;background:var(--lime);clip-path:polygon(50% 0,100% 100%,78% 100%,50% 42%,22% 100%,0 100%)}
+nav ul{display:flex;gap:30px;list-style:none;font-size:14px;font-weight:500;color:var(--bone-2)}
+nav ul a:hover{color:var(--lime)}
+@media(max-width:820px){nav ul{display:none}}
+
+/* hero */
+.hero{padding:110px 0 90px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero .grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;opacity:.35;mask-image:radial-gradient(ellipse at 70% 30%,#000 0,transparent 70%)}
+.hero .wrap{position:relative}
+.hero h1{max-width:14ch;margin:18px 0 26px}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
+.hero .note{margin-top:22px;font-family:var(--m);font-size:12px;color:var(--mute)}
+
+/* stats */
+.stats{border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.stat{padding:38px 28px 38px 0;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--h);font-size:clamp(36px,4vw,56px);font-weight:800;color:var(--lime);line-height:1}
+.stat span{display:block;margin-top:10px;color:var(--bone-2);font-size:15px}
+@media(max-width:720px){.stats .wrap{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line);padding:26px 0}}
+
+/* sections */
+section{padding:100px 0;border-bottom:1px solid var(--line)}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
+.head h2{margin-top:14px}
+@media(max-width:820px){.head{grid-template-columns:1fr}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.card{background:var(--ink-2);padding:36px 30px}
+.card .mono{display:block;margin-bottom:18px}
+.card h3{margin-bottom:12px}
+.card p{color:var(--bone-2);font-size:15.5px}
+.card ul{margin-top:18px;list-style:none;font-family:var(--m);font-size:12.5px;color:var(--mute);line-height:2}
+.card ul li::before{content:"— ";color:var(--lime)}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);counter-reset:s}
+.step{background:var(--ink);padding:34px 28px;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--m);font-size:12px;color:var(--lime);display:block;margin-bottom:26px}
+.step h3{font-size:19px;margin-bottom:10px}
+.step p{font-size:15px;color:var(--bone-2)}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* guardrails */
+.rails{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:start}
+.rails .box{background:var(--ink-2);border:1px solid var(--line);padding:30px;font-family:var(--m);font-size:13px;line-height:1.9;color:var(--bone-2)}
+.rails .box .k{color:var(--mute)}
+.rails .box .v{color:var(--lime)}
+.rails .box .c{color:#5f5f66}
+.rails ol{list-style:none;margin-top:28px}
+.rails ol li{padding:18px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:36px 1fr;gap:14px}
+.rails ol li:last-child{border-bottom:1px solid var(--line)}
+.rails ol li span{font-family:var(--m);font-size:12px;color:var(--lime);padding-top:4px}
+.rails ol li b{display:block;font-family:var(--h);font-size:17px;margin-bottom:4px}
+.rails ol li small{font-size:14.5px;color:var(--bone-2);display:block}
+@media(max-width:900px){.rails{grid-template-columns:1fr}}
+
+/* offers */
+.offers{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.offer{background:var(--ink-2);padding:34px 28px;display:flex;flex-direction:column;min-height:330px}
+.offer.first{background:var(--lime);color:var(--lime-ink)}
+.offer.first .mono,.offer.first p{color:var(--lime-ink)}
+.offer .mono{display:block;margin-bottom:22px}
+.offer h3{margin-bottom:8px}
+.offer .price{font-family:var(--m);font-size:13px;color:var(--mute);margin-bottom:16px}
+.offer.first .price{color:#3a4a10}
+.offer p{font-size:15px;color:var(--bone-2);flex:1}
+.offer a{margin-top:22px;font-family:var(--h);font-weight:700;font-size:14px;color:var(--lime)}
+.offer.first a{color:var(--lime-ink)}
+.offer a::after{content:" →"}
+@media(max-width:1000px){.offers{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.offers{grid-template-columns:1fr}}
+
+/* cta */
+.final{padding:120px 0;text-align:left;border-bottom:0}
+.final h2{max-width:18ch}
+.final .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:40px 0;font-size:13.5px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--lime)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><i></i>Automate Demand</a>
+    <ul>
+      <li><a href="#what">What we automate</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#guardrails">Guardrails</a></li>
+      <li><a href="#offers">Engagements</a></li>
+      <li><a href="https://campaignautomation.ai/tools/readiness-score/" class="btn ghost" style="padding:10px 16px">Readiness Score</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="grid"></div>
+  <div class="wrap">
+    <span class="mono">Bounded autonomy for B2B demand generation</span>
+    <h1>Demand that runs itself. <em>Inside your bounds.</em></h1>
+    <p class="lede">Automate Demand runs your paid search, paid social and pipeline programs continuously — optimizing bids, budgets, audiences and hand-offs within guardrails you define. No per-step approvals. No runaway spend. No new platform to migrate to.</p>
+    <div class="cta">
+      <a class="btn solid" href="https://campaignautomation.ai/tools/readiness-score/">Get your free Readiness Score</a>
+      <a class="btn ghost" href="#how">See how it works</a>
+    </div>
+    <div class="note">Works on top of Google Ads · Microsoft Ads · Meta · LinkedIn · HubSpot · Salesforce — via MCP and native APIs</div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>13 hrs</b><span>saved per campaign deployment, on average</span></div>
+    <div class="stat"><b>27%</b><span>average ROAS improvement across automated programs</span></div>
+    <div class="stat"><b>+2 pts</b><span>average Quality Score gain on paid search accounts</span></div>
+  </div>
+</div>
+
+<section id="what">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="mono">What we automate</span><h2>Three layers of demand, one set of rules.</h2></div>
+      <p class="lede" style="font-size:18px">Most "AI marketing" tools bolt a chatbot onto a dashboard. We instrument the layers that actually move pipeline and let them optimize against the outcomes you care about.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="mono">01 · Demand capture</span>
+        <h3>Paid search</h3>
+        <p>Bid, budget and query-level optimization that reacts to conversion data hourly — not at next month's review.</p>
+        <ul><li>Search-term mining &amp; negatives</li><li>Budget pacing against pipeline goals</li><li>Quality Score &amp; RSA hygiene</li><li>Waste detection &amp; auto-pause</li></ul>
+      </div>
+      <div class="card">
+        <span class="mono">02 · Demand creation</span>
+        <h3>Paid social &amp; ABM</h3>
+        <p>Audience rotation, creative refresh and account-list syncing so LinkedIn and Meta programs never go stale.</p>
+        <ul><li>Target-account list sync from CRM</li><li>Creative fatigue detection</li><li>Frequency &amp; spend ceilings</li><li>Stage-based retargeting</li></ul>
+      </div>
+      <div class="card">
+        <span class="mono">03 · Demand hand-off</span>
+        <h3>Pipeline &amp; CRM</h3>
+        <p>Every lead routed, enriched and scored the moment it lands — with impact written back to the platforms that generated it.</p>
+        <ul><li>Lead routing &amp; enrichment</li><li>Offline conversion upload</li><li>Stage-to-platform feedback loops</li><li>Attribution that survives audits</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="mono">How it works</span><h2>Instrument. Bound. Automate. Report.</h2></div>
+      <p class="lede" style="font-size:18px">Every automation we ship follows the same trigger → action → impact schema, so you always know what fired, why, and what it changed.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Instrument</h3><p>We connect your ad platforms, analytics and CRM through MCP and native APIs, and map every event to a trigger/action/impact record.</p></div>
+      <div class="step"><h3>Set the bounds</h3><p>Together we define budget caps, bid ceilings, audience constraints, brand-safety rules and escalation thresholds — in plain language.</p></div>
+      <div class="step"><h3>Automate</h3><p>Programs run continuously inside those bounds. Anything that would cross a line pauses and escalates to a human instead of guessing.</p></div>
+      <div class="step"><h3>Report</h3><p>A weekly ledger of every action taken, the impact it had, and the guardrails it respected — readable by your CFO, not just your ad ops lead.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="guardrails">
+  <div class="wrap">
+    <div class="rails">
+      <div>
+        <span class="mono">Guardrails</span>
+        <h2 style="margin-top:14px">Autonomy is only useful when it's bounded.</h2>
+        <p class="lede" style="font-size:18px;margin-top:18px">Per-step approval kills speed. Unbounded AI kills budgets. Guardrails are how you get both speed and control.</p>
+        <ol>
+          <li><span>SPEND</span><div><b>Hard budget caps</b><small>Daily, weekly and campaign-level ceilings the system cannot exceed — full stop.</small></div></li>
+          <li><span>BIDS</span><div><b>Bid &amp; CPA ceilings</b><small>Maximum bids and target-CPA/ROAS floors that bound every optimization decision.</small></div></li>
+          <li><span>REACH</span><div><b>Audience constraints</b><small>Allowed geos, industries, seniority bands and exclusion lists — enforced before spend, not after.</small></div></li>
+          <li><span>BRAND</span><div><b>Brand-safety &amp; messaging rules</b><small>Approved claims, prohibited terms and placement exclusions, checked on every creative change.</small></div></li>
+          <li><span>ESCALATE</span><div><b>Escalation thresholds</b><small>Any change above a set magnitude routes to a human with full context — and waits.</small></div></li>
+        </ol>
+      </div>
+      <div class="box">
+<span class="c"># example guardrail set · paid search</span><br>
+<span class="k">program:</span>        <span class="v">"enterprise-demand-q4"</span><br>
+<span class="k">budget.daily_cap:</span> <span class="v">2400 CAD</span><br>
+<span class="k">budget.weekly_cap:</span> <span class="v">15000 CAD</span><br>
+<span class="k">bids.max_cpc:</span>     <span class="v">18.50</span><br>
+<span class="k">bids.target_cpa:</span>  <span class="v">≤ 240</span><br>
+<span class="k">geo.allow:</span>        <span class="v">[CA, US]</span><br>
+<span class="k">terms.block:</span>      <span class="v">["free", "cheap", competitor_brands]</span><br>
+<span class="k">escalate.if:</span>      <span class="v">budget_change &gt; 20%</span><br>
+<span class="k">escalate.to:</span>      <span class="v">growth-lead@yourco.com</span><br>
+<span class="k">report.cadence:</span>   <span class="v">weekly · monday 08:00</span><br>
+<br>
+<span class="c"># every action logged as trigger → action → impact</span><br>
+<span class="k">2026-09-04 07:12</span> <span class="v">search_term_waste</span> → paused 14 terms → <span class="v">−$318/wk</span><br>
+<span class="k">2026-09-04 07:12</span> <span class="v">cpa_drift</span> → bid −8% (3 ad groups) → <span class="v">CPA 261 → 239</span><br>
+<span class="k">2026-09-05 11:40</span> <span class="v">budget_change 24%</span> → <span style="color:#ffb347">escalated · awaiting human</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="offers">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="mono">Engagements</span><h2>Start free. Scale when the numbers say so.</h2></div>
+      <p class="lede" style="font-size:18px">Same offer stack as our sister brand, campaignautomation.ai — pointed squarely at demand generation.</p>
+    </div>
+    <div class="offers">
+      <div class="offer first">
+        <span class="mono">Step 0 · Free</span>
+        <h3>Readiness Score</h3>
+        <div class="price">4 minutes · no signup</div>
+        <p>A five-dimension self-assessment — data access, measurement, campaign structure, governance, tooling — that tells you which tier of automation you can safely run today.</p>
+        <a href="https://campaignautomation.ai/tools/readiness-score/">Take the assessment</a>
+      </div>
+      <div class="offer">
+        <span class="mono">Step 1</span>
+        <h3>Demand Audit</h3>
+        <div class="price">$750 – $2,500</div>
+        <p>We instrument your accounts, quantify waste and latency, and hand you a prioritized automation map with expected impact per item.</p>
+        <a href="#contact">Book an audit</a>
+      </div>
+      <div class="offer">
+        <span class="mono">Step 2</span>
+        <h3>Automation Sprint</h3>
+        <div class="price">$5K – $15K · 2–4 weeks</div>
+        <p>We build, bound and ship the highest-impact automations from your audit, with the guardrail set and reporting ledger in place.</p>
+        <a href="#contact">Scope a sprint</a>
+      </div>
+      <div class="offer">
+        <span class="mono">Step 3</span>
+        <h3>Strategy Portal</h3>
+        <div class="price">Monthly</div>
+        <p>Ongoing optimization, guardrail tuning and a live ledger of every action across your demand programs — with a human in the loop where you want one.</p>
+        <a href="#contact">Talk to us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <div class="wrap">
+    <span class="mono">Get started</span>
+    <h2 style="margin-top:14px">Find out how much of your demand engine can run itself.</h2>
+    <p class="lede" style="margin-top:18px">Take the free Readiness Score, or tell us about your programs and we'll come back with a scoped audit.</p>
+    <div class="cta">
+      <a class="btn solid" href="https://campaignautomation.ai/tools/readiness-score/">Get your Readiness Score</a>
+      <a class="btn ghost" href="mailto:dave@clickshift.ca?subject=Automate%20Demand%20%E2%80%94%20audit%20request">Email us about an audit</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Automate Demand · A <a href="https://campaignautomation.ai">campaignautomation.ai</a> brand, operated by <a href="https://clickshift.ca">Click Shift Marketing</a>, Québec</div>
+    <div><a href="https://campaignautomation.ai/tools/readiness-score/">Readiness Score</a> &nbsp;·&nbsp; <a href="https://campaignautomation.ai">Training &amp; build guides</a> &nbsp;·&nbsp; <a href="mailto:dave@clickshift.ca">Contact</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
