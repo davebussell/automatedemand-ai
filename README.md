@@ -1,2 +1,2 @@
 # automatedemand-ai
-automatedemand.ai landing site (GitHub Pages)
+automatedemand.co landing site (GitHub Pages)
