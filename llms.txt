@@ -1,0 +1,24 @@
+# Automate Demand
+
+> Automate Demand runs B2B paid search, paid social and pipeline programs continuously inside guardrails the client defines. It is built for B2B demand generation leaders who own pipeline across paid search, paid social and the hand-off to sales.
+
+Automate Demand works on top of Google Ads, Microsoft Ads, Meta, LinkedIn, HubSpot and Salesforce through MCP and native APIs, with no new platform to migrate to. Every automation follows a trigger, action, impact schema; anything that would cross a guardrail pauses and escalates to a human, and a weekly ledger lists every action taken. The site is one page. It is a campaignautomation.co brand, operated by Click Shift Marketing, Québec; the free Readiness Score and the training and build guides are on campaignautomation.co. Contact: dave@clickshift.ca.
+
+## The page
+
+- [Automate Demand: B2B demand generation that runs itself, inside your guardrails](https://automatedemand.co/): the whole site, on one page.
+- [What we automate](https://automatedemand.co/#what): three layers: demand capture (paid search), demand creation (paid social and ABM) and demand hand-off (pipeline and CRM).
+- [How it works](https://automatedemand.co/#how): instrument, set the bounds, automate, report; every action is recorded as trigger, action and impact.
+- [Guardrails](https://automatedemand.co/#guardrails): hard budget caps, bid and CPA ceilings, audience constraints, brand-safety and messaging rules, and escalation thresholds.
+- [Engagements](https://automatedemand.co/#offers): Step 0, the free Readiness Score; Step 1, a Demand Audit ($750 to $2,500); Step 2, an Automation Sprint ($5K to $15K, 2 to 4 weeks); Step 3, the Strategy Portal (monthly).
+- [Get started](https://automatedemand.co/#contact): take the free Readiness Score, or email about an audit.
+
+## Sister brand
+
+- [Readiness Score](https://campaignautomation.co/tools/readiness-score/): a free five-dimension self-assessment (data access, measurement, campaign structure, governance, tooling), 4 minutes, no signup, that shows which tier of automation you can safely run today.
+- [campaignautomation.co](https://campaignautomation.co/): the sister brand with the same offer stack, and the training and build guides.
+- [Click Shift Marketing](https://clickshift.ca/): the company that operates Automate Demand.
+
+## Optional
+
+- [Sitemap](https://automatedemand.co/sitemap.xml): the one public page
